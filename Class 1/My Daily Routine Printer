@@ -1,4 +1,0 @@
-print("My Daily Routine Printer")
-print("1. Waking up \n2. Having breakfast \n3. Going to school \n4. Playing \n5. Studying ")
-hours = 2 + 2 + 2 + 2 + 3 + 3 + 3
-print("Total study hours in a week: ", hours)
